@@ -1,7 +1,7 @@
 # Fahrplan-Roboter — Status
 
 > **Diese Datei schreibt der Roboter selbst** — bitte nicht von Hand ändern.
-> Zuletzt aktualisiert: **28.11.2026, 16:17 Uhr** (Berliner Zeit)
+> Zuletzt aktualisiert: **01.12.2026, 23:51 Uhr** (Berliner Zeit)
 
 ---
 
@@ -11,9 +11,9 @@
 
 | | |
 |---|---|
-| Zeitpunkt | 24.11.2026, 16:00 Uhr |
-| Fahrplan-Stand in `feed/` | 2026-11-21 (vor 7 Tagen) |
-| Daten | 33.093 Fahrten · 299 Linien · 3.073 Halte |
+| Zeitpunkt | 01.12.2026, 23:51 Uhr |
+| Fahrplan-Stand in `feed/` | 2026-11-28 (vor 3 Tagen) |
+| Daten | 33.008 Fahrten · 299 Linien · 3.084 Halte |
 | Nach `feed/` übernommen | ja |
 | Plausibilitäts-Prüfung | an (Schwelle 50 %) |
 
