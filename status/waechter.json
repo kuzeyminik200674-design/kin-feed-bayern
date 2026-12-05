@@ -1,8 +1,8 @@
 {
-  "letzter_lauf": "2026-11-28T15:17:03.973Z",
+  "letzter_lauf": "2026-12-05T15:23:57.517Z",
   "schwelle_tage": 10,
-  "feed_version": "2026-11-21",
-  "fahrten": 33093,
+  "feed_version": "2026-11-28",
+  "fahrten": 33008,
   "gueltig_bis": "2027-03-31",
   "alter_tage": 7,
   "ergebnis": "ok",
