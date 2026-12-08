@@ -4,26 +4,26 @@
   "license_url": "http://opendefinition.org/licenses/cc-by/",
   "attribution": "© DELFI e.V.",
   "scope": "bayern-rail",
-  "generated_at": "2026-12-01T22:51:42.620Z",
-  "feed_version": "2026-11-28",
-  "feed_start_date": "20261114",
+  "generated_at": "2026-12-08T15:41:33.697Z",
+  "feed_version": "2026-12-05",
+  "feed_start_date": "20261121",
   "feed_end_date": "20270331",
   "counts": {
-    "routes": 299,
-    "trips": 33008,
-    "stops": 3084,
-    "stop_times": 437700,
-    "calendar": 3418,
-    "calendar_dates": 55897,
-    "agencies": 39
+    "routes": 302,
+    "trips": 33004,
+    "stops": 3036,
+    "stop_times": 438616,
+    "calendar": 3261,
+    "calendar_dates": 51329,
+    "agencies": 40
   },
   "sizes_gz_bytes": {
-    "stop_times": 2602737,
-    "stops": 64922,
-    "routes": 2036,
-    "trips": 133471,
-    "calendar": 10471,
-    "calendar_dates": 146972,
-    "agencies": 593
+    "stop_times": 2592402,
+    "stops": 64026,
+    "routes": 2037,
+    "trips": 132820,
+    "calendar": 10140,
+    "calendar_dates": 134388,
+    "agencies": 606
   }
 }
