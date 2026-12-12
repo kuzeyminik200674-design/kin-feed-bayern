@@ -1,7 +1,7 @@
 # Fahrplan-Roboter — Status
 
 > **Diese Datei schreibt der Roboter selbst** — bitte nicht von Hand ändern.
-> Zuletzt aktualisiert: **08.12.2026, 16:41 Uhr** (Berliner Zeit)
+> Zuletzt aktualisiert: **12.12.2026, 22:50 Uhr** (Berliner Zeit)
 
 ---
 
@@ -12,7 +12,7 @@
 | | |
 |---|---|
 | Zeitpunkt | 08.12.2026, 16:41 Uhr |
-| Fahrplan-Stand in `feed/` | 2026-12-05 (vor 3 Tagen) |
+| Fahrplan-Stand in `feed/` | 2026-12-05 (vor 7 Tagen) |
 | Daten | 33.004 Fahrten · 302 Linien · 3.036 Halte |
 | Nach `feed/` übernommen | ja |
 | Plausibilitäts-Prüfung | an (Schwelle 50 %) |
@@ -27,8 +27,8 @@ Der Wächter lädt nichts herunter. Er prüft nur, ob der Fahrplan in `feed/` zu
 
 | | |
 |---|---|
-| Zeitpunkt | 05.12.2026, 16:23 Uhr |
-| Fahrplan-Stand in `feed/` | 2026-11-28 (7 Tage alt) |
+| Zeitpunkt | 12.12.2026, 22:50 Uhr |
+| Fahrplan-Stand in `feed/` | 2026-12-05 (7 Tage alt) |
 | Erlaubt | höchstens 10 Tage |
 | Laut Daten gültig bis | 2027-03-31 |
 
