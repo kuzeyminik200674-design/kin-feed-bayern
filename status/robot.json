@@ -1,12 +1,12 @@
 {
-  "letzter_lauf": "2026-12-16T00:33:12.696Z",
+  "letzter_lauf": "2026-12-22T11:48:23.164Z",
   "ergebnis": "aktualisiert",
   "grund": null,
   "pruefung": "an",
   "min_prozent": 50,
   "daten_uebernommen": true,
-  "feed_version": "2026-12-12",
-  "fahrten": 33107,
-  "linien": 300,
-  "halte": 3064
+  "feed_version": "2026-12-19",
+  "fahrten": 31710,
+  "linien": 281,
+  "halte": 2712
 }
